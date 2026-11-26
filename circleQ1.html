@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Concentric Circles</title>
+  <style>
+    .container {
+      position: relative;
+      width: 60px;  /* Diameter of the largest circle (30px * 2) */
+      height: 60px;
+      margin: 50px auto;
+    }
+
+    .circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+    }
+
+    /* Radius: 30px -> Diameter: 60px */
+    .outer {
+      width: 60px;
+      height: 60px;
+      background-color: #3498db; /* Blue */
+    }
+
+    /* Radius: 20px -> Diameter: 40px */
+    .middle {
+      width: 40px;
+      height: 40px;
+      background-color: #2ecc71; /* Green */
+    }
+
+    /* Radius: 10px -> Diameter: 20px */
+    .inner {
+      width: 20px;
+      height: 20px;
+      background-color: #e74c3c; /* Red */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="circle outer"></div>
+    <div class="circle middle"></div>
+    <div class="circle inner"></div>
+  </div>
+
+</body>
+</html>
